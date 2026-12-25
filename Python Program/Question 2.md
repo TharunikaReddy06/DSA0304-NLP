@@ -21,4 +21,6 @@ for value, task in inputs:
     else:
         print(value, "- Invalid", task)
 
-![Uploading Screenshot 2026-12-24 225552.png…]()
+Output:
+<img width="2058" height="1218" alt="Screenshot 2026-12-24 225552" src="https://github.com/user-attachments/assets/1b417211-6076-4d70-9ec4-1c5adf097141" />
+
